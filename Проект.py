@@ -15,7 +15,7 @@ from time import sleep
 bot = telebot.TeleBot("")
 
 # Базовая папка для всех пользователей
-BASE_OBUCH_PATH = r"C:\Users\Admin\PycharmProjects\PythonProject3\obuch"
+BASE_OBUCH_PATH = r".\obuch"
 
 m_markup = types.ReplyKeyboardMarkup(resize_keyboard=True, row_width=1)
 btn1 = types.KeyboardButton('о боте')
@@ -581,4 +581,5 @@ def echo_all(message):
 
 
 print("Бот запущен")
+
 bot.polling()
