@@ -274,7 +274,7 @@ def testing(message):
                         f"⚠️ Модель большая ({file_size_mb:.1f} MB). Сжимаю до 30 MB..."
                     )
 
-                    compressed_path = compress_model_simple(file_path, max_size_mb=30)
+                    compressed_path = compress_model(file_path, max_size_mb=30)
                     compressed_size = get_file_size_mb(compressed_path)
 
                     if compressed_size <= 30:
@@ -583,3 +583,4 @@ def echo_all(message):
 print("Бот запущен")
 
 bot.polling()
+
